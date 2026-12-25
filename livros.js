@@ -514,7 +514,7 @@ window.LIVROS = [
   "idade": "5–9 anos",
   "preco": 11.5,
   "precoNovo": null,
-  "vendido": false,
+  "vendido": true,
   "descricao": "Da autora da Disciplina Positiva. Um menino aprende a criar um cantinho especial para se acalmar quando fica nervoso."
  },
  {
@@ -562,7 +562,7 @@ window.LIVROS = [
   "idade": "6–9 anos",
   "preco": 19.95,
   "precoNovo": null,
-  "vendido": false,
+  "vendido": true,
   "descricao": "Clara Luz é uma fadinha que se recusa a seguir o livro de mágicas e inventa as próprias. Clássico de Fernanda Lopes de Almeida sobre criatividade."
  },
  {
@@ -754,7 +754,7 @@ window.LIVROS = [
   "idade": "4–8 anos",
   "preco": 5,
   "precoNovo": null,
-  "vendido": false,
+  "vendido": true,
   "descricao": "Josias vira motivo de risada na escola e quer se esconder. Num acampamento com o pai, conhece Estela, uma estrelinha que também escondia sua luz."
  },
  {
